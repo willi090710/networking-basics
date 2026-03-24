@@ -1,2 +1,19 @@
-# networking-basics
-This repository contains my notes and practical exercises on networking fundamentals.    I am building a strong understanding of core concepts such as IP addressing, subnetting, DNS, ports, and the OSI model.    These fundamentals are essential for cloud computing, system administration, and cybersecurity.
+# Networking Basics
+
+## Overview
+Learning core networking concepts essential for cloud computing and cybersecurity.
+
+## Topics
+- IP addressing (IPv4/IPv6)  
+- OSI model  
+- TCP vs UDP  
+- DNS & ports  
+
+## Progress
+- [x] IP basics  
+- [x] Subnetting  
+- [ ] DNS  
+- [ ] Protocols  
+
+## Goal
+Build a strong understanding of how networks operate and communicate.
